@@ -1,0 +1,18 @@
+# Web Framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+
+# AWS SDK
+boto3==1.35.0
+botocore==1.35.0
+
+# Data Processing
+numpy==1.26.4
+pandas==2.2.3
+
+# Configuration
+python-dotenv==1.0.1
+
+# Additional Dependencies
+pydantic==2.9.2
+typing-extensions==4.12.2
